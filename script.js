@@ -289,21 +289,26 @@ if (registerMainBtn) {
     }
 
     // Download rules button
-    if (downloadBtn) {
-        downloadBtn.addEventListener('click', () => {
-            gsap.to('.download-btn', {
-                duration: 0.3,
-                scale: 0.95,
-                yoyo: true,
-                repeat: 1,
-                ease: 'power2.inOut'
-            });
-
-            setTimeout(() => {
-                alert('Rules PDF download will be available soon. Please check back later!');
-            }, 600);
+if (downloadBtn) {
+    downloadBtn.addEventListener('click', () => {
+        gsap.to('.download-btn', {
+            duration: 0.3,
+            scale: 0.95,
+            yoyo: true,
+            repeat: 1,
+            ease: 'power2.inOut'
         });
-    }
+
+        setTimeout(() => {
+            const link = document.createElement('a');
+            link.href = 'Rulebook & Guidelines.pdf';    // path to your PDF file
+            link.download = 'RulesBook.pdf'; // suggested download filename
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }, 600);
+    });
+}
 
     // Button hover effects
     document.querySelectorAll('button, .cta-button').forEach(button => {
