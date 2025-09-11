@@ -241,7 +241,7 @@ if (registerMainBtn) {
 
         // Open in new tab after animation
         setTimeout(() => {
-            window.open('https://www.namecheap.com/domains/registration/results/?domain=acm', '_blank');
+            window.open('https://forms.gle/e8vVqsEGzKbo2bmt9', '_blank');
         }, 600);
     });
 }
