@@ -1000,6 +1000,13 @@ body::after {
     color: #cc0000;
     font-size: 0.9rem;
 }
+.footer-bottom1 {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 0, 0, 0.2);
+    color: #D4AF37;
+    font-size: bold;
+}
 
 /* Responsive Design - Improved Mobile View */
 @media (max-width: 768px) {
